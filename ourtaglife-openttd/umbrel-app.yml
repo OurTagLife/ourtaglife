@@ -1,0 +1,20 @@
+manifestVersion: 1
+id: ourtaglife-openttd
+category: gaming
+name: OpenTTD
+version: "1.0.0"
+tagline: Open-source transport and city simulation game in your browser
+description: >-
+  OpenTTD is an open-source simulation game based upon Transport Tycoon Deluxe.
+  Build rail, road, water, and air networks to connect industries and grow towns
+  directly from your web browser.
+developer: OpenTTD Team
+website: https://openttd.org
+dependencies: []
+repo: https://github.com/rogerrum/docker-openttd
+support: https://github.com
+port: 3000
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
